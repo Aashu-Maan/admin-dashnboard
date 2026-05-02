@@ -11,7 +11,7 @@ export function Router() {
      
       </Route>
        <Route element={<DashboardLayout />}>
-      <Route path="/dashboard" element={<DashboardPage />} />
+      <Route path="/" element={<DashboardPage />} />
      
       <Route path="/users" element={<UsersPage />} />
       <Route path="/reports" element={<ReportsPage />} />
