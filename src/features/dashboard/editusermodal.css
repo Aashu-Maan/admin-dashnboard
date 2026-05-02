@@ -1,0 +1,39 @@
+.edit-model {
+    position: fixed;
+    top: 100px;
+    left: 50%;
+    width: 300px;
+    height: 300px;
+    border-radius: 10px;
+    transform: translateX(-50%);
+    background-color: white;
+    box-shadow: 4px 4px 10px rgba(0,0,0,0.3);
+    text-align: center;
+    padding: 10px;
+   
+}
+.edit-model form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+   
+    align-items: flex-start;
+    gap: 15px;
+    margin-top: 20px;
+}
+.edit-model form input {
+    padding: 5px;
+    width: 80%;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+.form-group {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+}
+.form-group label {
+   font-weight: bold;
+}
+

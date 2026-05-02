@@ -1,0 +1,171 @@
+.user-header {
+   
+  box-shadow: 0px 3px 5px rgba(0, 0, 0, 0.4);
+    margin: 20px 0 10px 0;
+    padding: 5px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+   padding: 5px;
+    border: none;
+}
+
+.user-header .create-btn {
+    background-color: #4a4de7;
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.user-header #search-input {
+    padding: 5px;
+    width: 150px;
+    border-radius: 10px;
+    border: none;
+    display: block;
+   
+}
+#user-table {
+   background-color: white;
+    width: 100%;
+    border-radius: 10px;
+}
+
+#user-table th {
+    padding: 8px;
+    text-align: left;
+    /*color:  #4a4de7; */
+    color: black;
+}
+#user-table th button {
+    background: none;
+    padding: 2px;
+    color: #4a4de7;
+    border: 1px solid #4a4de7;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+}
+ #user-table td {
+   padding: 8px;
+    text-align: left;
+    font-weight: 500;
+   /* color: #4a4de7; */
+   color: black
+}
+ .status-active {
+    background-color: #22c55e;
+    border-radius: 5px;
+    padding: 5px;
+    color: white;
+}
+ .status-disabled {
+    background-color: #ef4444;
+    border-radius: 5px;
+    padding: 5px;
+    color: white;
+}
+#user-table .edit-btn {
+    background-color: #4a4de7;
+    color: white;
+    padding: 5px 10px;
+    font-size: 16px;
+     border: none;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.actions-buttons {
+    border: 1px solid #4a4de7;
+    color: #4a4de7;
+    margin: 5px 0 0 5px;
+    padding: 5px;
+    font-size: 13px;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+.pagination button{
+  border: none;
+  color: #4a4de7;
+  background: transparent;
+  font-size: 14px;
+}
+@media (max-width: 480px) {
+    #user-table {
+        font-size: 13px;
+     
+        width: 100%;
+        border-collapse: collapse;
+       
+    }
+    #user-table th {
+    padding: 3px;
+    text-align: center;
+    color: black;
+    font-size: 13px;
+}
+ #user-table td {
+    padding: 5px;
+    text-align: center;
+    font-weight: 400;
+    font-size: 12px;
+    
+}
+.user-header h3 {
+font-size: 16px;
+}
+.user-header input[type = "text"] {
+    padding: 5px;
+    width: 100px;
+    border-radius: 10px;
+    border: none;
+}
+.user-header .create-btn {
+    background-color: #4a4de7;
+    color: white;
+    padding: 3px;
+    border: none;
+    font-size: 13px;
+    border-radius: 5px;
+    cursor: pointer;
+   
+}
+.menu {
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+}
+
+}
+@media (min-width: 481px) and (max-width: 769px) {
+    #user-table {
+        font-size: 14px;
+        width: 100%;
+        border-collapse: collapse;
+    }
+    #user-table th {
+    padding: 5px;
+    text-align: center;
+    color: black;
+}
+ #user-table td {
+    padding: 5px;
+    text-align: center;
+    font-weight: 400;
+
+}
+.user-header input[type="text"] {
+    width: 150px;
+}
+.user-header h3 {
+    font-size: 16px;
+}
+.user-header .create-btn {
+    padding: 4px 8px;
+    font-size: 14px;
+}
+
+}

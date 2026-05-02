@@ -1,0 +1,30 @@
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   font-family: 'Inter', sans-serif;
+}
+
+.dashboard-layout {
+    width: 100%;
+    min-width: 450px;
+    height: auto;
+   
+    background-color: white;
+}
+#container {
+    display: flex;
+    width: 100%;
+    min-height: calc(100vh - 70px);
+   background-color:  #DFF2FE;
+    height: auto;
+   
+}
+#main-content {
+flex: 1;
+background-color: #DFF2FE;
+padding: 5px;
+height: calc(100vh - 70px);
+overflow-x: auto;
+position: relative;
+}
